@@ -13,7 +13,7 @@
 
   <style>
     /* ==========================================================================
-       1. GLOBAL THEME VARIABLES
+1. GLOBAL THEME VARIABLES
        Defines the color scheme and theme variables used across the entire site.
        ========================================================================== */
     :root {
@@ -29,7 +29,7 @@
     }
 
     /* ==========================================================================
-       2. BASE RESET & TYPOGRAPHY
+2. BASE RESET & TYPOGRAPHY
        Resets default margins, padding, and sets core typography fonts.
        ========================================================================== */
     * {
@@ -55,7 +55,7 @@
     }
 
     /* ==========================================================================
-       3. PAGE CONTAINER
+3. PAGE CONTAINER
        Controls maximum page width and centers content horizontally.
        ========================================================================== */
     .container {
@@ -65,7 +65,7 @@
     }
 
     /* ==========================================================================
-       4. NAVIGATION BAR
+4. NAVIGATION BAR
        Sticky header bar fixed to the top of the viewport.
        ========================================================================== */
     nav {
@@ -107,7 +107,7 @@
     }
 
     /* ==========================================================================
-       5. HERO / PROFILE SECTION
+5. HERO / PROFILE SECTION
        Profile photo, introductory bio, and call-to-action buttons.
        ========================================================================== */
     .hero {
@@ -182,6 +182,7 @@
       border-radius: 8px;
       font-size: 1.05rem;
       font-weight: 600;
+      cursor: pointer;
       transition: background-color 0.2s;
     }
 
@@ -190,7 +191,7 @@
     }
 
     /* ==========================================================================
-       6. SECTION HEADINGS & DIVIDERS
+6. SECTION HEADINGS & DIVIDERS
        Header structure with horizontal accent line.
        ========================================================================== */
     .section-header {
@@ -213,7 +214,7 @@
     }
 
     /* ==========================================================================
-       7. PROJECTS SECTION
+7. PROJECTS SECTION
        Grid list cards displaying project previews and trigger buttons.
        ========================================================================== */
     .projects-list {
@@ -285,7 +286,7 @@
     }
 
     /* ==========================================================================
-       8. SKILLS SECTION
+8. SKILLS SECTION
        Category cards with pill badges.
        ========================================================================== */
     .skills-category {
@@ -318,7 +319,7 @@
     }
 
     /* ==========================================================================
-       9. FOOTER
+9. FOOTER
        Social links, contact anchors, and copyright bar.
        ========================================================================== */
     footer {
@@ -368,7 +369,7 @@
     }
 
     /* ==========================================================================
-       10. PROJECT MODAL POPUPS
+10. PROJECT MODAL POPUPS
        Popup modal containers, overlays, close buttons, and image galleries.
        ========================================================================== */
     .modal {
@@ -474,7 +475,7 @@
       margin-top: 15px;
     }
     /* ==========================================================================
-       11. MOBILE RESPONSIVENESS
+11. MOBILE RESPONSIVENESS
        Responsive layout breakpoints for smaller viewports.
        ========================================================================== */
     @media (max-width: 768px) {
@@ -524,7 +525,7 @@
     <!-- HERO SECTION -->
     <section class="hero">
       <div class="hero-card">
-        <img src="Ryman Headshot.png" alt="Ryman Mahnke Photo" class="profile-img">
+        <img src="Ryman%20Headshot.png" alt="Ryman Mahnke Photo" class="profile-img">
         <div class="hero-content">
           <h1>Ryman Mahnke</h1>
           <p class="hero-subtitle">Mechanical Engineering Student @ UCLA</p>
@@ -548,7 +549,7 @@
       <div class="projects-list">
         <!-- Project Card 1: Differential Mounting Assembly -->
         <div class="project-item">
-          <img src="differential-mount-photo.png" alt="Dufferential Mount" class="project-img">
+          <img src="Engineering%20Portfolio%20Files/differential-mount-photo.png" alt="Differential Mount" class="project-img">
           <div class="project-info">
             <h3>Differential Mounting Assembly</h3>
             <p>Designed and optimized two differential mounts to hold the differential perfectly in place under torque loads</p>
@@ -560,7 +561,7 @@
 
         <!-- Project Card 2: Motor Mounting Assembly -->
         <div class="project-item">
-          <img src="motor-mount-photo.png" alt="Motor Mount" class="project-img">
+          <img src="Engineering%20Portfolio%20Files/motor-mount-photo.png" alt="Motor Mount" class="project-img">
           <div class="project-info">
             <h3>Motor Mounting Assembly</h3>
             <p>Designed two motor mounting pieces to hold the motor steady onto the chassis under torque loads.</p>
@@ -696,27 +697,26 @@
       </div>
       
       <hr class="modal-section-divider">
-            <hr class="modal-section-divider">
       
-            <div class="modal-block">
-              <h3 class="modal-section-title">📷 Media & CAD Views</h3>
-              <div class="gallery-grid">
-                <div class="gallery-item">
-                  <img src="DM-Assembly.png" alt="Differential Assembly Model">
-                </div>
-                <div class="gallery-item">
-                  <img src="DM-FEA-photo.png" alt="FEA Load Analysis">
-                </div>
-                <div class="gallery-item">
-                  <img src="DM-FEA-photo-2.png" alt="FEA Load Analysis">
-                </div>   
-                <div class="gallery-item">
-                  <img src="DM-top-op-photo.png" alt="Topology Optimization">
-                </div>
-              </div>
-            </div>
+      <div class="modal-block">
+        <h3 class="modal-section-title">📷 Media & CAD Views</h3>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="Engineering%20Portfolio%20Files/DM-Assembly%20(1).png" alt="Differential Assembly Model">
+          </div>
+          <div class="gallery-item">
+            <img src="Engineering%20Portfolio%20Files/DM-FEA-photo.png" alt="FEA Load Analysis">
+          </div>
+          <div class="gallery-item">
+            <img src="Engineering%20Portfolio%20Files/DM-FEA-photo-2.png" alt="FEA Load Analysis">
+          </div>   
+          <div class="gallery-item">
+            <img src="Engineering%20Portfolio%20Files/DM-top-op-photo.png" alt="Topology Optimization">
           </div>
         </div>
+      </div>
+    </div>
+  </div>
 
   <!-- Modal 2: Motor Mounting Assembly -->
   <div id="motor-modal" class="modal">
@@ -774,13 +774,13 @@
         <h3 class="modal-section-title">Media & CAD Views</h3>
         <div class="gallery-grid">
           <div class="gallery-item">
-            <img src="MM-Assembly.png" alt="SolidWorks CAD Model">
+            <img src="Engineering%20Portfolio%20Files/MM-Assembly.png" alt="SolidWorks CAD Model">
           </div>
           <div class="gallery-item">
-            <img src="MM-FEA-photo.png" alt="Ansys Stress Analysis">
+            <img src="Engineering%20Portfolio%20Files/MM-FEA-photo.png" alt="Ansys Stress Analysis">
           </div>
           <div class="gallery-item">
-            <img src="MM-top-op-photo.png" alt="Top Op Photo">
+            <img src="Engineering%20Portfolio%20Files/MM-top-op-photo.png" alt="Top Op Photo">
           </div>
         </div>
       </div>
@@ -798,10 +798,10 @@
       <hr class="modal-header-line">
       <!-- Embedded Document Preview inside Modal -->
       <iframe 
-        src="Engineering%20Portfolio%20Resume%20-%20Ryman%20Mahnke%20-%20Google%20Docs.pdf" 
+        src="Engineering%20Portfolio%20Files/Engineering%20Portfolio%20Resume%20-%20Ryman%20Mahnke%20-%20Google%20Docs.pdf" 
         class="pdf-container" 
         type="application/pdf">
-        <p>Your browser does not support inline PDFs. <a href="Engineering%20Portfolio%20Resume%20-%20Ryman%20Mahnke%20-%20Google%20Docs.pdf" target="_blank">Click here to view or download the resume.</a></p>
+        <p>Your browser does not support inline PDFs. <a href="Engineering%20Portfolio%20Files/Engineering%20Portfolio%20Resume%20-%20Ryman%20Mahnke%20-%20Google%20Docs.pdf" target="_blank">Click here to view or download the resume.</a></p>
       </iframe>
     </div>
   </div>
